@@ -1,0 +1,17 @@
+
+nav {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: white;
+  border-radius: 20PX;
+  border: 1px solid orange;
+
+}
+.a{
+  text-decoration: none;
+  color: black;
+  padding-right: 20px;
+}
+div{
+  background-color: black;
+}
